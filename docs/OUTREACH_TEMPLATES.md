@@ -1,0 +1,63 @@
+# Outreach Templates — DRAFT ONLY / مسودات فقط
+
+Do not send any message without the user's explicit approval of the exact recipient, channel, and final text.
+
+## Consulting introduction — English
+Subject: Practical support for internal controls and finance processes
+
+Hello [Name],
+
+I came across [specific, verified company initiative or service] while learning about [Company]. My work focuses on accounting, internal controls, audit, risk, and practical process improvement.
+
+If strengthening [specific evidence-based area] is relevant to your team, I can share a short outline of a possible remote engagement with clear scope and deliverables. This is exploratory; I do not assume you currently need the service.
+
+Would a brief overview be useful?
+
+Best regards,  
+[Approved professional name]
+
+## Introduction — Arabic
+الموضوع: دعم عملي في الرقابة الداخلية والإجراءات المالية
+
+مرحبًا أستاذ/أستاذة [الاسم]،
+
+اطلعت على [معلومة محددة وموثقة عن الشركة أو نشاطها]، وأحببت التعريف بخبرتي في المحاسبة والرقابة الداخلية والمراجعة وإدارة المخاطر وتحسين الإجراءات.
+
+إذا كان تطوير [المجال المحدد والمدعوم بمعلومة موثقة] ضمن أولويات فريقكم، يمكنني إعداد تصور مختصر لخدمة عن بُعد بنطاق ومخرجات واضحين. لا أفترض أن لديكم احتياجًا حاليًا؛ أردت فقط معرفة مدى ملاءمة الفكرة.
+
+هل يناسبكم أن أشارككم تصورًا مختصرًا؟
+
+مع خالص التحية،  
+[الاسم المهني المعتمد]
+
+## Training partnership — English
+Subject: Potential remote training collaboration
+
+Hello [Name],
+
+I noticed [verified evidence the organization provides relevant training]. I develop practical training concepts around internal audit, internal controls, risk, and fraud awareness, subject to confirming the audience and learning objectives.
+
+Would you be open to reviewing a one-page outline for a potential remote workshop or training partnership?
+
+Best regards,  
+[Approved professional name]
+
+## تعاون تدريبي — العربية
+الموضوع: تعاون محتمل في التدريب عن بُعد
+
+مرحبًا [الاسم]،
+
+لاحظت أن [معلومة موثقة عن برامج التدريب التي تقدمها الجهة]. أعمل على تطوير محتوى تدريبي عملي في المراجعة الداخلية والرقابة وإدارة المخاطر والتوعية بالاحتيال، مع تحديد المحتوى وفق مستوى المتدربين وأهداف البرنامج.
+
+هل يمكنني مشاركة تصور من صفحة واحدة لورشة عن بُعد أو تعاون تدريبي محتمل؟
+
+تحياتي،  
+[الاسم المهني المعتمد]
+
+## Personalization checklist
+- Source is specific, current, and public.
+- Need is evidence-based, not guessed.
+- Credentials and claims are verified.
+- Message is concise, respectful, and easy to decline.
+- Recipient and channel are approved.
+- Status stays DRAFT — NOT SENT until execution is separately approved and verified.
