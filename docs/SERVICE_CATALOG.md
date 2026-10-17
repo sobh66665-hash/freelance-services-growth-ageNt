@@ -1,5 +1,8 @@
 # Service Catalog — Validation Draft
 
+**Provisional personal brand:** Mohammed Sobhy  
+**Brand status:** Temporary working name for draft materials only. This is not a registered business name.
+
 This is a hypothesis list, not a final offer. Validate demand, scope, credentials, delivery capacity, and pricing before making promises.
 
 ## 1. Internal Controls Diagnostic
@@ -36,5 +39,7 @@ Possible deliverables: facilitated risk identification, control mapping, priorit
 Confirm approved biography and credentials, scope and exclusions, sanitized sample deliverables, delivery capacity, pricing/currency, and any contract/NDA/insurance or local professional review requirements.
 
 ## Positioning draft — not approved for publication
-English: Practical internal controls, finance-process improvement, and audit training for teams that need clearer procedures and more effective risk management.
-Arabic: استشارات عملية في الرقابة الداخلية وتحسين الإجراءات المالية، وتدريب في المراجعة وإدارة المخاطر لمساعدة الفرق على تنظيم العمل وتقوية الضوابط.
+English: Mohammed Sobhy provides practical internal-controls, finance-process improvement, and audit-training support for teams that need clearer procedures and more effective risk management.
+Arabic: يقدم محمد صبحي خدمات استشارية عملية في الرقابة الداخلية وتحسين الإجراءات المالية، وتدريبًا في المراجعة وإدارة المخاطر لمساعدة الفرق على تنظيم العمل وتقوية الضوابط.
+
+Do not publish this positioning statement until the user approves it.
