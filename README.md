@@ -1,9 +1,12 @@
 # Freelance Services Growth Agent
 
-Purpose: help market verified consulting and training services to international remote clients in Arabic and English.
+**Provisional personal brand:** Mohammed Sobhy  
+**Purpose:** Help Mohammed Sobhy market verified consulting and training services to international remote clients in Arabic and English.
+
+The name is a temporary working identity, not a registered business or company brand. Use it consistently in draft materials until the user changes it.
 
 ## MVP status
-This repository starts with service hypotheses, lead-research rules, bilingual draft templates, and measurement files. It does not send messages, publish content, submit proposals, or make commitments on the user's behalf.
+This repository contains service hypotheses, lead-research rules, bilingual draft templates, and measurement files. It does not send messages, publish content, submit proposals, or make commitments on the user's behalf.
 
 ## Service hypotheses to validate
 - Internal-controls and risk assessment
@@ -18,8 +21,8 @@ These are hypotheses, not proven demand or final offers. Confirm credentials, sc
 1. Choose a narrow buyer segment and service hypothesis.
 2. Research organizations using permitted public sources.
 3. Record source URL, date, evidence, fit rationale, and unknowns in data/LEADS_TEMPLATE.csv.
-4. Prepare a tailored service angle and bilingual outreach draft.
-5. Mark all outreach DRAFT — NOT SENT until the user approves the exact recipient, channel, and final text.
+4. Prepare a tailored service concept and bilingual outreach draft using the provisional name Mohammed Sobhy.
+5. Mark all outreach DRAFT — NOT SENT until the user approves the exact recipient and exact text.
 6. Log only verified actions and outcomes.
 7. Review weekly metrics and refine the offer based on evidence.
 
@@ -37,7 +40,7 @@ These are hypotheses, not proven demand or final offers. Confirm credentials, sc
 - Respect opt-outs and platform terms.
 - Do not commit to price, scope, or deadlines.
 - Do not store passwords, API keys, session cookies, or sensitive client records here.
-- Keep this repository private unless the user decides otherwise.
+- Keep the repository private unless the user decides otherwise.
 
 ## Files
 - docs/SERVICE_CATALOG.md — service hypotheses and validation questions
