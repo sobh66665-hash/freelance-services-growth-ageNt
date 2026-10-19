@@ -1,66 +1,71 @@
 # Outreach Templates — DRAFT ONLY / مسودات فقط
 
-**Provisional name for drafts: Mohammed Sobhy / محمد صبحي.**  
-This is a temporary personal-brand choice, not a registered company identity.
+**Provisional name for drafts:** Mohammed Sobhy | محمد صبحي.  
+This is a temporary personal working identity, not a registered company name.
 
-Do not send any message without the user's explicit approval of the exact recipient, channel, and final text.
+**Never send** a message without the user's explicit approval of the exact recipient, channel, and final text. Approval does not trigger automatic sending.
 
-## Consulting introduction — English
-Subject: Practical support for internal controls and finance processes
+## Remote finance support — English
+**Subject:** Exploring remote support for finance processes
 
 Hello [Name],
 
-I came across [specific, verified company initiative or service] while learning about [Company]. I'm Mohammed Sobhy, and my work focuses on accounting, internal controls, audit, risk, and practical process improvement.
+I came across [specific, verified public detail] while learning about [Company]. I'm Mohammed Sobhy, and I'm exploring remote support in bookkeeping coordination and accounting supervision, internal controls and risk consulting, and finance-process improvement and documentation.
 
-If strengthening [specific evidence-based area] is relevant to your team, I can share a short outline of a possible remote engagement with clear scope and deliverables. This is exploratory; I do not assume you currently need the service.
+If [specific area supported by the source] is relevant to your team's priorities, I can prepare a short outline with a clearly defined scope and deliverables. I don't assume you currently need this support, and the exact scope and availability would need to be confirmed.
 
-Would a brief overview be useful?
+Would a brief outline be useful?
 
 Best regards,  
 Mohammed Sobhy
 
-## Introduction — Arabic
-الموضوع: دعم عملي في الرقابة الداخلية والإجراءات المالية
+## دعم مالي عن بُعد — العربية
+**الموضوع:** بحث إمكانية دعم الإجراءات المالية عن بُعد
 
-مرحبًا أستاذ/أستاذة [الاسم]،
+مرحبًا [الاسم]،
 
-أنا محمد صبحي، وأركز في عملي على المحاسبة والرقابة الداخلية والمراجعة وإدارة المخاطر وتحسين الإجراءات. اطلعت على [معلومة محددة وموثقة عن الشركة أو نشاطها]، وأحببت التعريف بخدماتي المقترحة.
+اطلعت على [معلومة عامة محددة وموثقة] أثناء التعرف على [الشركة]. أنا محمد صبحي، وأستكشف تقديم دعم عن بُعد في تنسيق أعمال مسك الدفاتر والإشراف المحاسبي، واستشارات الرقابة الداخلية وإدارة المخاطر، وتحسين الإجراءات المالية وتوثيقها.
 
-إذا كان تطوير [المجال المحدد والمدعوم بمعلومة موثقة] ضمن أولويات فريقكم، يمكنني إعداد تصور مختصر لخدمة عن بُعد بنطاق ومخرجات واضحين. لا أفترض أن لديكم احتياجًا حاليًا؛ أردت فقط معرفة مدى ملاءمة الفكرة.
+إذا كان [المجال المحدد والمدعوم بالمصدر] ضمن أولويات فريقكم، يمكنني إعداد تصور مختصر بنطاق ومخرجات واضحة. لا أفترض أن لديكم احتياجًا حاليًا، كما يجب تأكيد نطاق الخدمة والقدرة على تنفيذها قبل أي التزام.
 
-هل يناسبكم أن أشارككم تصورًا مختصرًا؟
+هل يناسبكم الاطلاع على تصور مختصر؟
 
 مع خالص التحية،  
 محمد صبحي
 
-## Training partnership — English
-Subject: Potential remote training collaboration
+## SME entering Saudi Arabia — English
+**Subject:** Finance-process support for Saudi market expansion
 
 Hello [Name],
 
-I'm Mohammed Sobhy. I develop practical training concepts around internal audit, internal controls, risk, and fraud awareness, subject to confirming the audience and learning objectives. I noticed [verified evidence the organization provides relevant training].
+I noticed [specific, verified public evidence of expansion or Saudi-market activity]. I'm Mohammed Sobhy, and I'm exploring remote support for finance-process documentation, internal controls, and bookkeeping coordination for growing businesses.
 
-Would you be open to reviewing a one-page outline for a potential remote workshop or training partnership?
+If this is relevant to your plans, I can draft a short, non-binding outline of possible work. I would not assume your current needs, and any regulatory or local-accounting questions would require appropriate local review.
+
+Would you be open to a brief outline?
 
 Best regards,  
 Mohammed Sobhy
 
-## تعاون تدريبي — العربية
-الموضوع: تعاون محتمل في التدريب عن بُعد
+## Potential advisory partner — English
+**Subject:** Potential remote collaboration on finance controls
 
-مرحبًا [الاسم]،
+Hello [Name],
 
-أنا محمد صبحي، وأعمل على تطوير محتوى تدريبي عملي في المراجعة الداخلية والرقابة وإدارة المخاطر والتوعية بالاحتيال، مع تحديد المحتوى وفق مستوى المتدربين وأهداف البرنامج. لاحظت [معلومة موثقة عن برامج التدريب التي تقدمها الجهة].
+I noticed that [Company] publicly provides [verified relevant service]. I'm exploring carefully scoped remote collaboration in internal controls, finance-process documentation, and accounting-workflow coordination.
 
-هل يمكنني مشاركة تصور من صفحة واحدة لورشة عن بُعد أو تعاون تدريبي محتمل؟
+If external support is ever relevant to your delivery model, I can share a concise outline for discussion. I would confirm scope, capacity, confidentiality, and responsibilities before making any commitment.
 
-تحياتي،  
-محمد صبحي
+Would an outline be useful?
 
-## Personalization checklist
-- Source is specific, current, and public.
-- Need is evidence-based, not guessed.
-- Credentials and claims are verified.
-- Message is concise, respectful, and easy to decline.
-- Recipient and channel are approved.
-- Status stays DRAFT — NOT SENT until execution is separately approved and verified.
+Best regards,  
+Mohammed Sobhy
+
+## Personalization and approval checklist
+- The source is public, specific, and current; include the source URL in the lead record.
+- Separate FACT from INFERENCE and UNKNOWN.
+- Do not assert that the prospect has a need unless supported by direct evidence.
+- Do not claim staffing, capacity, credentials, or results that have not been confirmed.
+- The recipient and channel are individually identified.
+- Status remains DRAFT — NOT SENT until an action is separately approved and later verified.
+- Any material change to recipient, channel, or text requires renewed approval.
