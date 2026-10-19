@@ -1,45 +1,59 @@
 # Service Catalog — Validation Draft
 
-**Provisional personal brand:** Mohammed Sobhy  
-**Brand status:** Temporary working name for draft materials only. This is not a registered business name.
+**Provisional personal brand:** Mohammed Sobhy | محمد صبحي  
+**Brand status:** Temporary personal working identity only; not a registered company.  
+**Status:** Service hypotheses for validation, not approved final offers.
 
-This is a hypothesis list, not a final offer. Validate demand, scope, credentials, delivery capacity, and pricing before making promises.
+## Priority services
 
-## 1. Internal Controls Diagnostic
-Arabic: تشخيص الرقابة الداخلية  
-Potential buyers: SMEs, founders, finance managers, operations leaders.  
-Possible deliverables: scoped review of selected processes, risk/control matrix, prioritized gaps, practical recommendations.  
-Questions: Which process? What documentation is available? Is this advisory or formal assurance? What confidentiality and data-access arrangements are required?
+### 1. Remote Bookkeeping Team Coordination & Accounting Supervision
+Arabic: تنسيق فريق مسك الدفاتر عن بُعد والإشراف المحاسبي
 
-## 2. Finance Procedures and Controls Documentation
-Arabic: توثيق الإجراءات المالية والضوابط  
-Potential buyers: growing companies formalizing finance operations.  
-Possible deliverables: process maps, responsibility matrix, control checklist, draft procedures.  
-Questions: Which processes and systems? Who approves final policies? Is local regulatory review required?
+Potential buyers: remote-first founders, small and medium businesses, and companies entering the Saudi market that need better coordination, review, and visibility over bookkeeping work.
 
-## 3. Practical Internal Audit Training
-Arabic: تدريب عملي في المراجعة الداخلية  
-Potential buyers: companies, training providers, accounting firms, finance teams.  
-Possible formats: remote workshop, tailored team session, short course.  
-Possible deliverables: learning objectives, exercises, sample risk-control matrix, audit-program practice, assessment.  
-Questions: Audience level, learner count, duration, language, objectives?
+Possible scope to validate: workflow coordination, review checklists, month-end close tracking, reconciliations follow-up, documentation standards, and management reporting review.
 
-## 4. Fraud Risk Awareness
-Arabic: التوعية بمخاطر الاحتيال وطرق الوقاية  
-Potential buyers: finance teams, SME leaders, audit and compliance teams.  
-Possible deliverables: awareness workshop on red flags, preventive controls, escalation, documentation.  
-Questions: Audience, sector, sensitive scenarios, and need for legal/compliance review?
+Important boundary: Do not claim that a bookkeeping team is already available or promise staffing capacity. Confirm the operating model, people, access, data-security arrangements, scope, and capacity with the user before offering delivery.
 
-## 5. Risk and Controls Workshop
-Arabic: ورشة إدارة المخاطر والضوابط للفرق المالية  
-Potential buyers: finance leaders, audit teams, training providers.  
-Possible deliverables: facilitated risk identification, control mapping, prioritized next steps.
+### 2. Internal Controls & Risk Consulting
+Arabic: استشارات الرقابة الداخلية وإدارة المخاطر
 
-## Before marketing any service
-Confirm approved biography and credentials, scope and exclusions, sanitized sample deliverables, delivery capacity, pricing/currency, and any contract/NDA/insurance or local professional review requirements.
+Potential buyers: founders and SMEs formalizing controls, improving accountability, or preparing for growth.
+
+Possible scope to validate: scoped process walkthroughs, risk-and-control matrices, control-gap prioritization, practical recommendations, and implementation tracking.
+
+Boundary: Clarify that this is consulting/advisory support, not statutory audit, legal advice, or a formal assurance opinion unless the user confirms the relevant authority and scope.
+
+### 3. Finance Process Improvement & Documentation
+Arabic: تحسين الإجراءات المالية وتوثيقها
+
+Potential buyers: growing SMEs, remote-first businesses, and founders preparing to operate in or expand into Saudi Arabia.
+
+Possible scope to validate: process maps, responsibility matrices, approval workflows, SOP drafts, close calendars, and control checklists.
+
+Boundary: Identify the relevant jurisdiction and system; obtain local professional review where tax, legal, or regulatory interpretation is required.
+
+## Target markets and buyer segments
+
+1. Remote-first or virtual-company founders internationally.
+2. Founders of SMEs seeking to enter the Saudi market.
+3. Young founders and SME owners in the GCC: UAE, Qatar, Bahrain, Kuwait, Oman, and Saudi Arabia outside the Riyadh region for the initial phase.
+4. Accounting/advisory partners where a clearly scoped remote collaboration is relevant.
+
+Exclude in-person roles and standalone training services from the initial outreach phase. Training may be reconsidered later only if the user explicitly changes the scope.
+
+## Qualification questions before any offer
+
+- What public evidence indicates a relevant business need?
+- Is the buyer, geography, and delivery model a fit?
+- What is known versus inferred or unknown?
+- What exact deliverables, time commitment, systems access, and confidentiality controls would be required?
+- Has the user confirmed capacity, credentials, pricing, and availability for this particular engagement?
 
 ## Positioning draft — not approved for publication
-English: Mohammed Sobhy provides practical internal-controls, finance-process improvement, and audit-training support for teams that need clearer procedures and more effective risk management.
-Arabic: يقدم محمد صبحي خدمات استشارية عملية في الرقابة الداخلية وتحسين الإجراءات المالية، وتدريبًا في المراجعة وإدارة المخاطر لمساعدة الفرق على تنظيم العمل وتقوية الضوابط.
 
-Do not publish this positioning statement until the user approves it.
+English: Mohammed Sobhy is exploring remote support in bookkeeping coordination and accounting supervision, internal controls and risk consulting, and finance-process improvement and documentation for growing businesses.
+
+Arabic: يستكشف محمد صبحي تقديم دعم عن بُعد في تنسيق أعمال مسك الدفاتر والإشراف المحاسبي، واستشارات الرقابة الداخلية وإدارة المخاطر، وتحسين الإجراءات المالية وتوثيقها للشركات النامية.
+
+This wording is a draft for research and personalization only. Do not publish it or present the services as confirmed available capacity until the user approves the exact offer.
