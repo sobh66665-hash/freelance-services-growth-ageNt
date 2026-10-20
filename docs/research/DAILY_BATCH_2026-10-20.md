@@ -50,3 +50,25 @@
 
 ## Approval gate
 No email, direct message, connection request, follow-up, proposal, or public post has been sent or scheduled. No repository merge or deployment was performed.
+
+
+## LinkedIn verification pass (2026-10-20)
+
+Public company pages were checked to enrich identity, location, size band, business description, and public leadership where clearly shown. LinkedIn company size is a platform-provided range, not audited headcount. Employee names are included only where surfaced publicly; do not treat an employee listing as proof that the person is the right buyer.
+
+- **Procural** — https://www.linkedin.com/company/procural/ — LinkedIn describes a B2B procurement/tendering platform, Manama HQ, founded 2022, 2–10 employees. A public company update references co-founder/director Fahad Abdulrahman and a Batelco partnership repost.
+- **Parcel Delivery W.L.L** — https://www.linkedin.com/company/tryparcel/ — LinkedIn describes business/restaurant/individual delivery, Manama HQ, founded 2019, 51–200 employees. Public LinkedIn content references founder Ali Dhaif; a public hiring repost identifies an Operations Manager role.
+- **FLOOSS** — https://www.linkedin.com/company/flooss/ — LinkedIn describes a digital financing company, Seef/Bahrain HQ, founded 2021, 51–200 employees. Public updates identify Fawaz Ghazal as Co-Founder & CEO and discuss regional expansion.
+- **Lumofy** — https://www.linkedin.com/company/lumofy/ — LinkedIn lists a Manama office and Riyadh HQ, 11–50 employees. Recheck target geography because the main HQ is Riyadh, which is excluded in the current initial targeting.
+- **TasHeel Financial Solutions** — https://www.linkedin.com/company/tasheel-financial-solutions/ — LinkedIn describes a Muscat-based travel-now-pay-later fintech, founded 2022, 2–10 employees. Public updates mention an Oman Air collaboration. Employee names surfaced, but titles were not verified.
+- **Madad** — https://www.linkedin.com/company/madad-app/ — LinkedIn describes a Muscat-based SaaS-enabled B2B HoReCa wholesale marketplace, founded 2020, 11–50 employees. Oman Startup Hub's public LinkedIn post identifies Qais Al Jedyani as CEO.
+- **HAL (حل)** — https://www.linkedin.com/company/hal-%D8%AD%D9%84/ — LinkedIn describes a Muscat-based embedded micro-financing fintech, founded 2023, 11–50 employees; public company updates identify Aziz Al AbdulSalam as CEO and Lutfi Al Shukaili as Co-Founder & CGO.
+- **Wadiaa (وديعة)** — https://www.linkedin.com/company/wadiaafunding/ — LinkedIn describes an Oman-based crowdfunding platform, Muscat HQ, founded 2021, 2–10 employees. Employee names surfaced but titles were not verified.
+- **Battery** — Oman Startup Hub listing remains the verified source; no confidently matched LinkedIn company page was established in this pass.
+- **Bookr** — no confidently matched current LinkedIn company page was established in this pass; current activity needs verification.
+
+### Important limits
+- Public LinkedIn company pages support organization-level research. Some employee/leadership details may be partial or stale.
+- No private emails, phone numbers, guessed addresses, or personal contact details were added.
+- No LinkedIn messages, connection requests, or other outreach were sent.
+- Next pass: verify decision-maker role and a public business contact route for each high-priority prospect, then check for an explicit, recent buying signal. Keep Lumofy lower priority until its target-market fit is resolved.
