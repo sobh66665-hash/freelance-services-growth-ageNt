@@ -43,3 +43,22 @@ English: Mohammed Sobhy provides practical internal-controls, finance-process im
 Arabic: يقدم محمد صبحي خدمات استشارية عملية في الرقابة الداخلية وتحسين الإجراءات المالية، وتدريبًا في المراجعة وإدارة المخاطر لمساعدة الفرق على تنظيم العمل وتقوية الضوابط.
 
 Do not publish this positioning statement until the user approves it.
+
+
+## Priority offers for market validation
+
+These are proposed offers, not yet approved commercial commitments. Validate buyer demand, scope, credentials, delivery capacity, country requirements, and pricing before making promises.
+
+### Priority 1 — Finance procedures and internal controls
+Potential scope: document selected finance processes, map responsibilities, prepare control checklists, and provide prioritized improvement recommendations. Confirm which processes and systems are in scope and who approves the final procedures.
+
+### Priority 2 — Bookkeeping capacity and supervision
+Potential scope: coordinate or provide bookkeeping staff and supervise work quality, subject to confirmed staffing availability, client scope, local requirements, access controls, confidentiality arrangements, and delivery capacity. Do not imply that staffing is already available unless verified.
+
+Practical internal-audit training, fraud-risk awareness, and risk-and-controls workshops remain secondary offers until demand and delivery requirements have been validated.
+
+## Client qualification before proposing work
+
+Confirm the client's country, business stage, service need, accounting system, approximate transaction volume, decision-maker role, required data access, language, budget range, timeline, and approval responsibilities.
+
+Do not promise staffing availability, compliance outcomes, audit assurance, tax or legal advice, or delivery dates unless the scope, authority, and capacity have been verified. Treat all service descriptions as validation hypotheses until explicitly approved.

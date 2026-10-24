@@ -25,3 +25,28 @@ Use only user-verified experience, credentials, and examples. Never invent testi
 
 ## Data hygiene
 Use UNKNOWN for unavailable metrics, not zero. Review stale leads. Do not commit secrets or sensitive documents. Keep the repository private unless the user chooses otherwise.
+
+
+## Lead qualification and outcome evidence
+
+Keep research activity, pipeline stages, and business outcomes separate. Suggested stages:
+- `researched`
+- `source_verified`
+- `qualified`
+- `draft_prepared`
+- `ready_for_review`
+- `approved_for_specific_outreach`
+- `contacted_and_verified`
+- `positive_reply`
+- `meeting_confirmed`
+- `proposal_submitted`
+- `client_won`
+- `revenue_verified`
+
+A draft is not a sent message. A positive reply is not a client. A proposal is not revenue. Record evidence for any claimed outcome; otherwise use `UNKNOWN`.
+
+Every qualified lead must include a source URL, check date, evidence note, service-fit rationale, confidence, and qualification status. Use `UNKNOWN` for unavailable facts and metrics, never zero as a substitute for missing data.
+
+Outreach approval must identify the exact recipient, channel, message version, and permitted timing. Material changes require renewed approval. Do not contact, publish, or submit anything without the relevant explicit approval.
+
+Review stale leads and record rejection or hold reasons. Do not inflate prospect counts to meet a quota. Keep business facts, inferences, and unknowns clearly labeled.
