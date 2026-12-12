@@ -85,14 +85,10 @@ jobs:
           target.write_text(json.dumps(record, indent=2) + chr(10), encoding="utf-8")
           summary = os.environ.get("GITHUB_STEP_SUMMARY")
           if summary:
-              Path(summary).write_text(
-                  f"## Freelance agent validation: {status}" + chr(10) +
-                  f"- Tests: {tests}; validation: {validation}" + chr(10) +
-                  "- External actions: none" + chr(10), encoding="utf-8", append=True
-              ) if False else open(summary, "a", encoding="utf-8").write(
-                  f"## Freelance agent validation: {status}" + chr(10) +
-                  f"- Tests: {tests}; validation: {validation}" + chr(10) +
-                  "- External actions: none" + chr(10))
+              with open(summary, "a", encoding="utf-8") as handle:
+                  handle.write(f"## Freelance agent validation: {status}" + chr(10))
+                  handle.write(f"- Tests: {tests}; validation: {validation}" + chr(10))
+                  handle.write("- External actions: none" + chr(10))
           print(f"Run evidence: {target}")
           PY
       - name: Upload validation report
