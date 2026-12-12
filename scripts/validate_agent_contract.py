@@ -22,20 +22,20 @@ TEMPLATES = [
 def validate_csv(path: Path) -> list[str]:
     issues = []
     if not path.is_file():
-        return [f"ERROR: missing template {path.relative_to(ROOT)}"]
+        return [f"ERROR: missing template {path.name}"]
     with path.open("r", encoding="utf-8-sig", newline="") as handle:
         reader = csv.reader(handle)
         try:
             headers = next(reader)
         except StopIteration:
-            return [f"ERROR: empty CSV template {path.relative_to(ROOT)}"]
+            return [f"ERROR: empty CSV template {path.name}"]
         if not headers or any(not h.strip() for h in headers):
-            issues.append(f"ERROR: blank or missing header in {path.relative_to(ROOT)}")
+            issues.append(f"ERROR: blank or missing header in {path.name}")
         if len(headers) != len(set(headers)):
-            issues.append(f"ERROR: duplicate headers in {path.relative_to(ROOT)}")
+            issues.append(f"ERROR: duplicate headers in {path.name}")
         for line_number, row in enumerate(reader, start=2):
             if len(row) != len(headers):
-                issues.append(f"ERROR: {path.relative_to(ROOT)}:{line_number} has {len(row)} fields; expected {len(headers)}")
+                issues.append(f"ERROR: {path.name}:{line_number} has {len(row)} fields; expected {len(headers)}")
     return issues
 
 def validate_contract(root: Path = ROOT) -> list[str]:
