@@ -19,10 +19,10 @@ TEMPLATES = [
     "data/CONTENT_IDEAS_TEMPLATE.csv",
     "data/WEEKLY_METRICS_TEMPLATE.csv",
 ]
-EMAIL_RE = re.compile(r"(?i)\\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}\\b")
-PHONE_RE = re.compile(r"(?<!\\w)\\+?\\d[\\d\\s().-]{7,}\\d(?!\\w)")
+EMAIL_RE = re.compile(r"(?i)\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b")
+PHONE_RE = re.compile(r"(?<!\w)\+?\d[\d\s().-]{7,}\d(?!\w)")
 PERSONAL_PROFILE_RE = re.compile(
-    r"(?i)https?://(?:www\\.)?linkedin\\.com/(?:in|pub)/[^\\s,;]+"
+    r"(?i)https?://(?:www\.)?linkedin\.com/(?:in|pub)/[^\s,;]+"
 )
 
 def validate_csv(path: Path) -> list[str]:
