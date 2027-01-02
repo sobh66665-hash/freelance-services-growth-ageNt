@@ -3,6 +3,7 @@
 from __future__ import annotations
 import argparse
 import csv
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,6 +19,11 @@ TEMPLATES = [
     "data/CONTENT_IDEAS_TEMPLATE.csv",
     "data/WEEKLY_METRICS_TEMPLATE.csv",
 ]
+EMAIL_RE = re.compile(r"(?i)\\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}\\b")
+PHONE_RE = re.compile(r"(?<!\\w)\\+?\\d[\\d\\s().-]{7,}\\d(?!\\w)")
+PERSONAL_PROFILE_RE = re.compile(
+    r"(?i)https?://(?:www\\.)?linkedin\\.com/(?:in|pub)/[^\\s,;]+"
+)
 
 def validate_csv(path: Path) -> list[str]:
     issues = []
@@ -38,6 +44,35 @@ def validate_csv(path: Path) -> list[str]:
                 issues.append(f"ERROR: {path.name}:{line_number} has {len(row)} fields; expected {len(headers)}")
     return issues
 
+def validate_data_pii(root: Path = ROOT) -> list[str]:
+    """Reject personal contact/profile data in data/ rows; header-only templates pass."""
+    issues = []
+    data_dir = root / "data"
+    if not data_dir.exists():
+        return issues
+    for path in sorted(p for p in data_dir.rglob("*") if p.is_file()):
+        try:
+            raw = path.read_text(encoding="utf-8-sig")
+        except UnicodeDecodeError:
+            issues.append(f"ERROR: cannot inspect non-text data file {path.relative_to(root)}")
+            continue
+        if path.suffix.casefold() == ".csv":
+            rows = list(csv.reader(raw.splitlines()))
+            records = rows[1:] if rows else []
+            for line_number, row in enumerate(records, start=2):
+                value = ",".join(row)
+                if EMAIL_RE.search(value):
+                    issues.append(f"ERROR: personal email detected in {path.relative_to(root)}:{line_number}")
+                if PHONE_RE.search(value):
+                    issues.append(f"ERROR: phone number detected in {path.relative_to(root)}:{line_number}")
+                if PERSONAL_PROFILE_RE.search(value):
+                    issues.append(f"ERROR: personal profile URL detected in {path.relative_to(root)}:{line_number}")
+        else:
+            for line_number, value in enumerate(raw.splitlines(), start=1):
+                if EMAIL_RE.search(value) or PHONE_RE.search(value) or PERSONAL_PROFILE_RE.search(value):
+                    issues.append(f"ERROR: possible personal contact/profile data in {path.relative_to(root)}:{line_number}")
+    return issues
+
 def validate_contract(root: Path = ROOT) -> list[str]:
     issues = []
     for relative in REQUIRED_FILES:
@@ -56,6 +91,7 @@ def validate_contract(root: Path = ROOT) -> list[str]:
                 issues.append(f"ERROR: {label} is missing required operating guardrail: {term}")
     for relative in TEMPLATES:
         issues.extend(validate_csv(root / relative))
+    issues.extend(validate_data_pii(root))
     return issues
 
 def main() -> int:
@@ -68,8 +104,8 @@ def main() -> int:
         "# Freelance Services Growth Agent — Contract Validation",
         "",
         f"- Result: **{'FAIL' if errors else 'PASS'}**",
-        "- Scope: required documentation, evidence/approval guardrails, and CSV template structure.",
-        "- Data access: template files only; no prospect records are transmitted.",
+        "- Scope: required documentation, evidence/approval guardrails, CSV template structure and PII guard.",
+        "- Data access: repository-local files only; no prospect records are transmitted.",
         "- External actions: none; no messages, proposals, publishing, or spending.",
         "",
         "## Findings",
