@@ -1,0 +1,25 @@
+name: Weekly Draft and Lead Hygiene Summary
+
+on:
+  schedule:
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: freelance-weekly-data-summary
+  cancel-in-progress: true
+
+jobs:
+  summary:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Summarize local CSV files
+        run: python scripts/weekly_data_summary.py
