@@ -1,7 +1,8 @@
 import tempfile
 import unittest
 from pathlib import Path
-from scripts.validate_agent_contract import validate_csv, validate_data_pii\nfrom scripts.weekly_data_summary import summarize_data, render_report
+from scripts.validate_agent_contract import validate_csv, validate_data_pii
+from scripts.weekly_data_summary import summarize_data, render_report
 
 class ContractValidationTests(unittest.TestCase):
     def test_rejects_duplicate_headers(self):
@@ -34,14 +35,14 @@ class ContractValidationTests(unittest.TestCase):
             data = Path(tmp) / "data"
             data.mkdir()
             (data / "LEADS.csv").write_text(
-                "Organization,Source_URL,Date_Checked\\nA,https://example.com,2027-01-02\\nB,,\\n",
+                "Organization,Source_URL,Date_Checked\nA,https://example.com,2027-01-02\nB,,\n",
                 encoding="utf-8",
             )
             (data / "CONTENT_IDEAS.csv").write_text(
-                "Title,Status,Approval_Status\\nDraft,DRAFT,PENDING\\nDone,PUBLISHED,APPROVED\\n",
+                "Title,Status,Approval_Status\nDraft,DRAFT,PENDING\nDone,PUBLISHED,APPROVED\n",
                 encoding="utf-8",
             )
-            (data / "WEEKLY_METRICS.csv").write_text("Week_Start,Leads\\n2027-01-01,2\\n", encoding="utf-8")
+            (data / "WEEKLY_METRICS.csv").write_text("Week_Start,Leads\n2027-01-01,2\n", encoding="utf-8")
             result = summarize_data(Path(tmp))
             self.assertEqual(result["leads"], 2)
             self.assertEqual(result["drafts_not_yet_approved"], 1)
