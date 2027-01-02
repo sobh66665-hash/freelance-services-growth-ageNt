@@ -1,3 +1,5 @@
+> **Visibility is set by the owner. While this repository may be public: never commit lead personal data, client names, contact details, or pricing commitments.**
+
 # Freelance Services Growth Agent
 
 **Provisional personal brand:** Mohammed Sobhy  
@@ -40,7 +42,7 @@ These are hypotheses, not proven demand or final offers. Confirm credentials, sc
 - Respect opt-outs and platform terms.
 - Do not commit to price, scope, or deadlines.
 - Do not store passwords, API keys, session cookies, or sensitive client records here.
-- Keep the repository private unless the user decides otherwise.
+- Repository visibility is controlled by the owner; public visibility is not a reason to store private lead or client data.
 
 ## Files
 - docs/SERVICE_CATALOG.md — service hypotheses and validation questions
