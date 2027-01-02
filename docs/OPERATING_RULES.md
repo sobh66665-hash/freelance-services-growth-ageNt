@@ -24,8 +24,7 @@ Approval is limited to the recipient, channel, and exact content shown. Material
 Use only user-verified experience, credentials, and examples. Never invent testimonials, client names, case studies, success metrics, or guarantees. Do not misrepresent training as certification or provide regulated professional advice beyond verified authority.
 
 ## Data hygiene
-Use UNKNOWN for unavailable metrics, not zero. Review stale leads. Do not commit secrets or sensitive documents. Keep the repository private unless the user chooses otherwise.
-
+Use UNKNOWN for unavailable metrics, not zero. Review stale leads. Do not commit secrets or sensitive documents. Repository visibility is controlled by the owner; even if the repository is public, never store lead personal data, client names, contact details, or confidential pricing commitments.
 
 ## Lead qualification and outcome evidence
 
